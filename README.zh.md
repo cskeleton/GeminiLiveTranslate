@@ -131,7 +131,7 @@ Sources/GeminiLiveTranslate/
 
 ## 许可证
 
-MIT
+[MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`）。自协议变更提交起生效；此前版本仍适用 MIT。
 
 ## 致谢
 

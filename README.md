@@ -137,7 +137,7 @@ Sources/GeminiLiveTranslate/
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`). Effective from the license-switch commit; prior versions remain under MIT.
 
 ## Credits
 
